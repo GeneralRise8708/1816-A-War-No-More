@@ -1870,16 +1870,6 @@ campaignTrail_temp.state_issue_score_json = [
     },
     {
         "model": "campaign_trail.state_issue_score",
-        "pk": 1882,
-        "fields": {
-            "state": 391,
-            "issue": 47,
-            "state_issue_score": -1,
-            "weight": 1
-        }
-    },
-    {
-        "model": "campaign_trail.state_issue_score",
         "pk": 1883,
         "fields": {
             "state": 392,
@@ -2075,16 +2065,6 @@ campaignTrail_temp.state_issue_score_json = [
             "state": 390,
             "issue": 48,
             "state_issue_score": 1,
-            "weight": 1
-        }
-    },
-    {
-        "model": "campaign_trail.state_issue_score",
-        "pk": 1908,
-        "fields": {
-            "state": 391,
-            "issue": 48,
-            "state_issue_score": -1,
             "weight": 1
         }
     },
@@ -2290,16 +2270,6 @@ campaignTrail_temp.state_issue_score_json = [
     },
     {
         "model": "campaign_trail.state_issue_score",
-        "pk": 1934,
-        "fields": {
-            "state": 391,
-            "issue": 49,
-            "state_issue_score": -1,
-            "weight": 1
-        }
-    },
-    {
-        "model": "campaign_trail.state_issue_score",
         "pk": 1935,
         "fields": {
             "state": 392,
@@ -2500,16 +2470,6 @@ campaignTrail_temp.state_issue_score_json = [
     },
     {
         "model": "campaign_trail.state_issue_score",
-        "pk": 1960,
-        "fields": {
-            "state": 391,
-            "issue": 50,
-            "state_issue_score": 1,
-            "weight": 1
-        }
-    },
-    {
-        "model": "campaign_trail.state_issue_score",
         "pk": 1961,
         "fields": {
             "state": 392,
@@ -2705,16 +2665,6 @@ campaignTrail_temp.state_issue_score_json = [
             "state": 390,
             "issue": 51,
             "state_issue_score": 1,
-            "weight": 1
-        }
-    },
-    {
-        "model": "campaign_trail.state_issue_score",
-        "pk": 1986,
-        "fields": {
-            "state": 391,
-            "issue": 51,
-            "state_issue_score": -1,
             "weight": 1
         }
     },
@@ -3057,15 +3007,6 @@ campaignTrail_temp.candidate_state_multiplier_json = [
     },
     {
         "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 1438,
-        "fields": {
-            "candidate": 131,
-            "state": 391,
-            "state_multiplier": 1
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
         "pk": 1439,
         "fields": {
             "candidate": 131,
@@ -3242,15 +3183,6 @@ campaignTrail_temp.candidate_state_multiplier_json = [
             "candidate": 132,
             "state": 390,
             "state_multiplier": 1
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 1464,
-        "fields": {
-            "candidate": 132,
-            "state": 391,
-            "state_multiplier": -0.0832
         }
     },
     {
@@ -4345,17 +4277,6 @@ campaignTrail_temp.answer_score_state_json = [
         "fields": {
             "answer": 14499,
             "state": 385,
-            "candidate": 131,
-            "affected_candidate": 131,
-            "state_multiplier": 0.015
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 14546,
-        "fields": {
-            "answer": 14499,
-            "state": 391,
             "candidate": 131,
             "affected_candidate": 131,
             "state_multiplier": 0.015
@@ -6497,17 +6418,6 @@ campaignTrail_temp.answer_score_state_json = [
     },
     {
         "model": "campaign_trail.answer_score_state",
-        "pk": 14932,
-        "fields": {
-            "answer": 14924,
-            "state": 391,
-            "candidate": 131,
-            "affected_candidate": 131,
-            "state_multiplier": -0.25
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
         "pk": 14934,
         "fields": {
             "answer": 14924,
@@ -6768,17 +6678,6 @@ campaignTrail_temp.answer_score_state_json = [
             "candidate": 131,
             "affected_candidate": 131,
             "state_multiplier": 0.02
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 15062,
-        "fields": {
-            "answer": 15059,
-            "state": 391,
-            "candidate": 131,
-            "affected_candidate": 131,
-            "state_multiplier": 0.015
         }
     },
     {
