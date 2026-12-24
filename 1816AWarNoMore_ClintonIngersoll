@@ -386,7 +386,7 @@ campaignTrail_temp.questions_json = [
         "pk": 14477,
         "fields": {
             "priority": 1,
-            "description": "Do you have any plans to attack Monroe for the so-called \"Charleston Convention\" ",
+            "description": "You open one of your many letters on you desk, this one coming from a concerned land speculator in the West, talking about the relationship between Native and Settler. Can you give a definitive take on such a policy?",
             "likelihood": 1
         }
     },
@@ -404,7 +404,7 @@ campaignTrail_temp.questions_json = [
         "pk": 14478,
         "fields": {
             "priority": 0,
-            "description": "Are there any states you want to visit before Election Day? ",
+            "description": "Are there any places where you would care to send resources and lobby state legislatures in the final week of the election? ",
             "likelihood": 1
         }
     },
@@ -1001,7 +1001,7 @@ campaignTrail_temp.answers_json = [
         "pk": 15074,
         "fields": {
             "question": 14475,
-            "description": "We will continue to rebuild the economy and maybe make an \"Era of Great Feelings.\""
+            "description": "I must remind the American people about my plans to bolster the American economy, eliminate partisanship, and usher in an Era of Great Feelings."
         }
     },
     {
@@ -1025,7 +1025,7 @@ campaignTrail_temp.answers_json = [
         "pk": 15081,
         "fields": {
             "question": 14475,
-            "description": "We need to continue our efforts to limit Slavery on the new territories. "
+            "description": "Shoring up Federalist support will be critical. I shall discuss my opposition to slavery and my plans to limit it in the territories."
         }
     },
     {
@@ -1033,7 +1033,7 @@ campaignTrail_temp.answers_json = [
         "pk": 15082,
         "fields": {
             "question": 14475,
-            "description": "We need to continue with our \"could be\" friendship with Great Britain and try not to get into another war. "
+            "description": "The Crown is the most powerful nation on Earth; We need to continue with our \"could be\" friendship with Great Britain and try not to get into another war. "
         }
     },
     {
@@ -1041,7 +1041,7 @@ campaignTrail_temp.answers_json = [
         "pk": 15083,
         "fields": {
             "question": 14475,
-            "description": "We need to continue our support for Tariffs and offer internal improvements. "
+            "description": "I shall remind the American people about my commitment to internal improvements, to expand benefits to the nation and expand welfare to her citizens."
         }
     },
     {
@@ -1097,7 +1097,7 @@ campaignTrail_temp.answers_json = [
         "pk": 15101,
         "fields": {
             "question": 14477,
-            "description": "All the time. The Southern states attempted to leave our sacred Union, and they now hope to regain the White House, using Monroe as a mere vessel? Disgraceful."
+            "description": "The government shall care little about the welfare of American-Indian tribes, nor shall their security be a priority. Settlers can settle matters to how they see fit."
         }
     },
     {
@@ -1105,7 +1105,7 @@ campaignTrail_temp.answers_json = [
         "pk": 15104,
         "fields": {
             "question": 14477,
-            "description": "It shall be utilized as a rebuttal. Attacks on the worst of my record will be met with the worst of theirs. "
+            "description": "Westward expansion must be thorough and complete. Tribes must either accept the terms of assimilation or be forcibly relocated otherwise. "
         }
     },
     {
@@ -1113,7 +1113,7 @@ campaignTrail_temp.answers_json = [
         "pk": 15107,
         "fields": {
             "question": 14477,
-            "description": "Why bother reopening sectional wounds for my own personal benefit? It is unseemly. "
+            "description": "Peaceful relations with the Indian is within our best interests as much as it is with theirs. We shall further this with careful dimpolacy and plannng with the Native."
         }
     },
     {
@@ -10783,7 +10783,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 15101,
             "candidate": 131,
-            "answer_feedback": "Fiery language - just be aware: further pushing the South away will do you no favors."
+            "answer_feedback": "This stance is more in-tune with the American population."
         }
     },
     {
@@ -10792,7 +10792,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 15104,
             "candidate": 131,
-            "answer_feedback": "Perhaps this is best."
+            "answer_feedback": "Some view this response as unethical, but it matters not; national expansion is very popular."
         }
     },
     {
@@ -10801,7 +10801,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 15107,
             "candidate": 131,
-            "answer_feedback": "How noble!"
+            "answer_feedback": "Not many in the West are bothered with the plight of the American Indian."
         }
     },
     {
@@ -11158,7 +11158,7 @@ campaignTrail_temp.answer_feedback_json = [
 ]
 
 campaignTrail_temp.candidate_image_url = "https://i.imgur.com/qPeWWbY.png";
-campaignTrail_temp.running_mate_image_url = "https://i.imgur.com/Cz1Ud6e.png";
+campaignTrail_temp.running_mate_image_url = "https://file.garden/aXK3gLDTlFOQKNZm/ingersoll?v=1798147466020";
 campaignTrail_temp.candidate_last_name = "Clinton";
 campaignTrail_temp.running_mate_last_name = "Ingersoll";
 
@@ -11194,7 +11194,7 @@ campaignTrail_temp.jet_data = [{
         "canName": "Clinton",
         "canImage": "https://i.imgur.com/qPeWWbY.png",
         "runName": "Ingersoll",
-        "runImage": "https://i.imgur.com/Cz1Ud6e.png"
+        "runImage": "https://file.garden/aXK3gLDTlFOQKNZm/ingersoll?v=1798147466020"
     },
     "banner_enabled": true
 }
